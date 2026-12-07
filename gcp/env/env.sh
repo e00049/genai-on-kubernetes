@@ -1,0 +1,8 @@
+export PROJECT_ID="nexusforge-ai-dev"
+export PREFIX="nexusforge"
+export REGION="us-east1"
+export ZONE="us-east1-b"
+export VERTEX_LOCATION="us-east1"
+export GEMINI_MODEL="gemini-2.5-flash"
+export AR_REPO="${PREFIX}-04-ar"
+export IMAGE_BASE="${REGION}-docker.pkg.dev/${PROJECT_ID}/${AR_REPO}/agent-api"
