@@ -20,5 +20,5 @@ Each cloud folder: `env/` config · `services/` app code · `deploy/` k8s manife
 | 0 | Bootstrap: APIs, budget | ✅ |
 | W | Workstation VM + VS Code Remote-SSH | ✅ |
 | 1 | FastAPI agent-api → Gemini | ✅ |
-| 2 | Container → Artifact Registry | ⏳ |
+| 2 | Container → Artifact Registry | ✅ |
 | 3–6 | GKE, Workload Identity, Gateway, Terraform | ⏳ |
